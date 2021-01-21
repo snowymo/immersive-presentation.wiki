@@ -11,5 +11,4 @@ Run two clients and see each other from the correct spatial position.
 Move the stereo with the right controller and see the real-time updates from another client.
 
 ## Drawing Object
-@Keru
-Hold left controller to draw lines.
+Hold left controller's trigger button to draw lines. Press and release the left grip once to present the drawing in 2D - the drawing would be flatten and float to the front. Press and release the left grip again to clean up the drawing.
