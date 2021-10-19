@@ -26,9 +26,6 @@ The rendering loop is located at [```onXRFrame()```](https://github.com/snowymo/
 ## How to render the scene
 The entry point of the scene renderer is located at [```window.scene.drawXRFrame(frame, pose);```](https://github.com/snowymo/immersive-presentation/blob/main/js/immersive-pre.js#L281).
 
-## How to draw customize objects.
-We can either customize inside https://github.com/snowymo/immersive-presentation/blob/main/js/render/scenes/scene.js#L231 or create our draw calls in parallel.
-
 ## How to create a demo with renderList items
 To create your own demo, go to the [scenes folder](https://github.com/snowymo/immersive-presentation/blob/main/js/render/scenes), create your own demo javaScript from the [demo template](https://github.com/snowymo/immersive-presentation/blob/main/js/render/scenes/demoTemplate.js), and add your demo content in the [```this.display```](https://github.com/snowymo/immersive-presentation/blob/main/js/render/scenes/demoTemplate.js#L10). You can find an example of a rotating textured cube in the template. You can find the current texture images and add your own under [texture folder](https://github.com/snowymo/immersive-presentation/media/textures). For more functions and shapes you can use, please see [renderList.js](). You can also change the background environment of your demo by adding a GLTF model to [the GLTF folder](https://github.com/snowymo/immersive-presentation/media/gltf) and set the  [```this.background```](https://github.com/snowymo/immersive-presentation/blob/main/js/render/scenes/demoTemplate.js#L6) to the relative path of your .gltf in your demo script. 
 
